@@ -1,0 +1,94 @@
+{
+  "vm": [
+    {
+      "name": "web-server",
+      "os": "Ubuntu 24.04",
+      "cpu": "2",
+      "ram": "4",
+      "disk": "30",
+      "ssh": "restricted",
+      "web": true,
+      "id": "mxdpkc75xdh7so",
+      "status": "En ejecución"
+    }
+  ],
+  "apps": [
+    {
+      "name": "portal-empresa",
+      "runtime": "Node.js",
+      "version": "1.0.0",
+      "id": "mxdpol178brnkg",
+      "https": true,
+      "status": "Disponible"
+    }
+  ],
+  "users": [
+    {
+      "name": "Ana Garcia",
+      "email": "ana@almacenes.com",
+      "license": "Business Basic",
+      "id": "mxdpzhywzlbf9j",
+      "mfa": true
+    }
+  ],
+  "answers": {},
+  "tickets": {
+    "0": true,
+    "1": true,
+    "2": true
+  },
+  "logs": [
+    {
+      "time": "7/12/2026, 14:33:05",
+      "msg": "Ticket resuelto: Servidor expuesto a Internet"
+    },
+    {
+      "time": "7/12/2026, 14:25:49",
+      "msg": "Ticket resuelto: Cuenta sin protección"
+    },
+    {
+      "time": "7/12/2026, 14:25:45",
+      "msg": "user-mfa · Ana Garcia"
+    },
+    {
+      "time": "7/12/2026, 14:25:34",
+      "msg": "Usuario creado: Ana Garcia"
+    },
+    {
+      "time": "7/12/2026, 14:17:56",
+      "msg": "Ticket resuelto: Aplicación sin desplegar"
+    },
+    {
+      "time": "7/12/2026, 14:17:52",
+      "msg": "app-https · portal-empresa"
+    },
+    {
+      "time": "7/12/2026, 14:17:04",
+      "msg": "Despliegue simulado: portal-empresa"
+    },
+    {
+      "time": "7/12/2026, 14:14:54",
+      "msg": "Ticket resuelto: Servidor expuesto a Internet"
+    },
+    {
+      "time": "7/12/2026, 14:14:47",
+      "msg": "vm-toggle · web-server"
+    },
+    {
+      "time": "7/12/2026, 14:14:46",
+      "msg": "vm-ssh · web-server"
+    },
+    {
+      "time": "7/12/2026, 14:14:43",
+      "msg": "vm-ssh · web-server"
+    },
+    {
+      "time": "7/12/2026, 14:14:43",
+      "msg": "vm-toggle · web-server"
+    },
+    {
+      "time": "7/12/2026, 14:13:46",
+      "msg": "Instancia creada: web-server"
+    }
+  ]
+}
